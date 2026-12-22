@@ -1,55 +1,400 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prathamesh Dalvi - Programmer, Web Developer</title>
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pratham - Developer Portfolio</title>
 
-</head>
-<body>
+    <link rel="icon" type="image/x-icon" href="favicon3.png" />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cloudflare.com"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="website2.css" />
+
+    <!-- Typed.js (Deferred for non-blocking load) -->
+    <script src="https://unpkg.com" defer></script>
+  </head>
+
+  <body>
     <header>
-        <h1>My Portfolio</h1>
+      <nav>
+        <div class="left">
+          <span id="element"></span>
+        </div>
+
+        <div class="right">
+          <ul>
+            <li>
+              <div class="dropdown">
+                <a href="#" class="dropbtn">Home</a>
+              </div>
+            </li>
+            <li>
+              <div class="dropdown">
+                <a href="#myskills" class="dropbtn">Skills</a>
+              </div>
+            </li>
+            <li>
+              <div class="dropdown">
+                <button class="dropbtn" type="button">
+                  Certifications <i class="fa-solid fa-chevron-down fa-xs"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="Python_Certificate_Skillup.pdf" target="_blank"
+                    >Python Certification Skillup</a
+                  >
+                  <a href="Python_Certificate_Infosys.pdf" target="_blank"
+                    >Python Certification Infosys</a
+                  >
+                  <a href="Data_Analytics_certificate.pdf" target="_blank"
+                    >Data Analytics Certificate</a
+                  >
+                  <a href="Eduskill_Internship_certificate.pdf" target="_blank"
+                    >Eduskill Internship Completion Certificate</a
+                  >
+                  <a href="PHN internship certificate.pdf" target="_blank"
+                    >PHN Internship Completion Certificate</a
+                  >
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="dropdown">
+                <button class="dropbtn" type="button">
+                  Projects <i class="fa-solid fa-chevron-down fa-xs"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="#dictionary-main">Dictionary_Gyan</a>
+                  <a href="#para-main" target="_blank">Text Para Phraser</a>
+                  <a href="#trendstop-main" target="_blank"
+                    >Trendstop Footwares Website</a
+                  >
+                  <a href="https://github.io" target="_blank"
+                    >Spam-Ham Detection</a
+                  >
+                  <a href="https://github.io" target="_blank"
+                    >Second Hand Car Price Prediction</a
+                  >
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="dropdown">
+                <button class="dropbtn" type="button">
+                  Contact Me <i class="fa-solid fa-chevron-down fa-xs"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="mailto:prathamesh11psd@gmail.com" target="_blank"
+                    >G-mail</a
+                  >
+                  <a href="https://linkedin.com" target="_blank">Linkedin</a>
+                  <a href="https://twitter.com" target="_blank">Twitter</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
     </header>
-    <nav>
-        <a class="menu-btn" href="website.html" target="_blank">Home</a>&nbsp;&nbsp;
-        <a class="menu-btn" href="Resume.html" target="_blank">Resume</a>&nbsp;&nbsp;
-        <a class="menu-btn" href="#">Certifications</a>&nbsp;&nbsp;
-        <a class="menu-btn" href="#">Blogs</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-        <a class="menu-btn" href="mailto:prathamesh11psd@gmail.com" target="_blank">Mail</a>&nbsp;&nbsp;
-        <a class="menu-btn" href="https://www.linkedin.com/in/prathamesh-dalvi-5b734a216/" target="_blank">Linkedin</a>&nbsp;&nbsp;
-        <a class="menu-btn" href="https://twitter.com/wonderboy181001" target="_blank">Twitter</a>
-
-    </nav>
     <main>
-       
-        <section>
-            <h1>Hi, I am</h1>
-            <h1>Prathamesh Dalvi</h1>
-            <h3>Computer Science Engineer  |  Web Developer |  Python |  C/C++</h3>
-            <br>
-            <input type="submit" value="KNOW MORE">
-            <input type="submit" value="HIRE ME">
-        </section>
-        <section>
-            <h2>
-                About me
-            </h2>
-            <img src="IMG_1729.jpg" alt="This is me" width="20%" height="40%">
-            <h3>Prathamesh Dalvi</h3>
-            <h4></h4>
-        </section>
+      <!-- Hero Section -->
+      <section class="firstsection reveal">
+        <div class="leftsection">
+          <span class="greeting">Hey there! 👋</span>
+          <h1 class="purple">Prathamesh Dalvi</h1>
+          <div class="bio-text">
+            <p>Welcome to my world of possibilities! 🌟</p>
+            <p>I'm a data maestro 📊 and a code sorcerer 💻✨.</p>
+            <p>Join me on this journey of innovation! 🚀</p>
+          </div>
+          <div class="buttons">
+            <button
+              class="btn btn-primary"
+              onclick="window.location.href = 'RESUME.pdf'"
+            >
+              <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="window.location.href = 'https://github.com'"
+            >
+              <i class="fa-brands fa-github"></i> Visit Github
+            </button>
+          </div>
+        </div>
+        <div class="rightsection">
+          <div class="image-glow">
+            <img src="3.png" alt="main-image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="secondsection reveal">
+        <div class="section-header">
+          <h2>Skills</h2>
+          <span class="text-gray">Skillset Includes...</span>
+        </div>
+        <div class="skills" id="myskills">
+          <ul>
+            <li>C++ Language</li>
+            <li>Python</li>
+            <li>Django</li>
+            <li>Django Rest Framework</li>
+          </ul>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS</li>
+            <li>Bootstrap CSS</li>
+            <li>Javascript</li>
+          </ul>
+          <ul>
+            <li>Google Cloud Platform</li>
+            <li>Cloud Computing</li>
+            <li>Data Analysis</li>
+            <li>Artificial Intelligence</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="thirdsection reveal">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <span class="text-gray">What I have done so far...</span>
+        </div>
+        <div class="projects">
+          <ul>
+            <li class="project-card reveal">
+              <div class="main" id="dictionary-main">
+                <div class="first">
+                  <h3>Dictionary Gyan</h3>
+                  <a
+                    href="https://prathamesh181001.github.io/Dictionary_Gyan/"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    Go To Project
+                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                  </a>
+                </div>
+                <div class="second">
+                  The Dictionary App, built with HTML5, CSS, and JavaScript,
+                  provides instant word meanings through a user-friendly
+                  interface. Features include real-time search, comprehensive
+                  definitions and responsive design for all devices.
+                </div>
+              </div>
+              <img
+                src="dictionary2.png"
+                alt="dictionary front page"
+                loading="lazy"
+                onerror="this.style.display = 'none'"
+              />
+            </li>
+
+            <li class="project-card reveal">
+              <div class="main" id="para-main">
+                <div class="first">
+                  <h3>Text Para Phraser</h3>
+                  <a
+                    href="https://github.io"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    Go To Project
+                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                  </a>
+                </div>
+                <div class="second">
+                  A text paraphraser app with a React front end offers users an
+                  intuitive interface for rephrasing text. Easily deployable, it
+                  ensures fast, reliable access to paraphrasing services,
+                  enhancing writing and learning experiences across various
+                  domains.
+                </div>
+              </div>
+              <img
+                src="textutils.png"
+                alt="text para front page"
+                loading="lazy"
+                onerror="this.style.display = 'none'"
+              />
+            </li>
+
+            <li class="project-card reveal">
+              <div class="main" id="trendstop-main">
+                <div class="first">
+                  <h3>Trendstop Footwares Website</h3>
+                </div>
+                <div class="second">
+                  Created a full-featured e-commerce footwear website,
+                  Trendstop, using Django, HTML, CSS, and JavaScript. Created
+                  Django projects and apps for products, users, and orders,
+                  configured the database, and defined models to manage and
+                  display products effectively.
+                </div>
+              </div>
+              <img
+                src="#"
+                alt="trendstop front page"
+                loading="lazy"
+                onerror="this.style.display = 'none'"
+              />
+            </li>
+
+            <li class="project-card reveal">
+              <div class="main">
+                <div class="first">
+                  <h3>Spam-Ham Detection</h3>
+                </div>
+                <div class="second">
+                  Created a spam-ham detection ML project which involves
+                  building a classifier to identify and separate spam (unwanted)
+                  from ham (legitimate) emails or messages using techniques of
+                  machine learning algorithms such as Naive Bayes and SVM
+                </div>
+              </div>
+              <img
+                src="#"
+                alt="spam ham front page"
+                loading="lazy"
+                onerror="this.style.display = 'none'"
+              />
+            </li>
+
+            <li class="project-card reveal">
+              <div class="main">
+                <div class="first">
+                  <h3>Second Hand Car Price Prediction</h3>
+                </div>
+                <div class="second">
+                  Created and develop a machine learning model that estimates
+                  the market value of used cars based on features like make,
+                  model, year, mileage, condition, and location, using
+                  algorithms like linear regression and decision trees.
+                </div>
+              </div>
+              <img
+                src="#"
+                alt="second hand car front page"
+                loading="lazy"
+                onerror="this.style.display = 'none'"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <a href="#">FAQ</a>
-        <a href="#">For Contact</a>
-        <a href="#">Terms of Use</a>
-        <a href="#">Privacy Policy</a>
-        <a href="#">&copy; 2022 | Prathamesh</a>
+      <div class="footer-container">
+        <p class="footer-quote">
+          "Portfolios are everything, promises are nothing. Do the work."
+        </p>
+
+        <div class="mainfooter">
+          <div class="subfooter1">
+            <h3>Let's Connect</h3>
+            <p>Enter your email below to know me and contact me.</p>
+            <form action="abc.php" method="post" class="contact-form">
+              <input
+                type="text"
+                name="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+              <input type="submit" value="Send" />
+            </form>
+          </div>
+
+          <div class="subfooter3">
+            <h3>Reach Out</h3>
+            <ul>
+              <li>
+                <a href="#"
+                  ><i class="fa-brands fa-instagram"></i> wonderboy_official_</a
+                >
+              </li>
+              <li>
+                <a href="tel:8530819074"
+                  ><i class="fa-solid fa-phone"></i> +91 8530819074</a
+                >
+              </li>
+              <li>
+                <a href="mailto:prathamesh11psd@gmail.com"
+                  ><i class="fa-solid fa-envelope"></i>
+                  prathamesh11psd@gmail.com</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-location-dot"></i> Medha, Satara,
+                  Maharashtra. (India)</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="end">
+          <p class="copyright">&copy; 2026-2027 Prathamesh Dalvi</p>
+          <div class="f3">
+            <a href="tel:8530819074" aria-label="Phone"
+              ><i class="fa-solid fa-address-book"></i
+            ></a>
+            <a href="https://x.com" target="_blank" aria-label="Twitter"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="mailto:prathamesh11psd@gmail.com" aria-label="Email"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+      </div>
     </footer>
 
-</body>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        if (typeof Typed !== "undefined") {
+          new Typed("#element", {
+            strings: ["Pratham's Portfolio 👨‍💻"],
+            typeSpeed: 50,
+          });
+        }
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 },
+        );
+
+        document
+          .querySelectorAll(".reveal")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
 </html>
